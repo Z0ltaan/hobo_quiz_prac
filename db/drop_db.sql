@@ -1,0 +1,1 @@
+DROP DATABASE quiz_db;
